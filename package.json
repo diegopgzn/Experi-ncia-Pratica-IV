@@ -1,0 +1,9 @@
+{
+  "name": "projeto-web-final",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npm run minify:css && npm run minify:js",
+    "minify:css": "npx cssnano src/css/style.css dist/style.min.css",
+    "minify:js": "npx terser src/js/app.js -o dist/app.min.js -c -m"
+  }
+}
